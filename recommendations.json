@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Nov 2026, 12:52 PM IST",
-  "count": 41,
+  "last_updated": "01 Dec 2026, 08:19 PM IST",
+  "count": 40,
   "data": [
     {
       "ticker": "SUZLON",
@@ -92,19 +92,6 @@
       "t2": 26.0,
       "sl": 16.1,
       "thesis": "Resolution of legacy bad debt book."
-    },
-    {
-      "ticker": "HFCL",
-      "name": "HFCL Ltd",
-      "cat": "penny",
-      "horizon": "Turnaround / Penny (2-4M)",
-      "timeframe": "2 - 4 Months",
-      "cmp": 180.74,
-      "entry": "177.1 - 182.5",
-      "t1": 235.0,
-      "t2": 262.1,
-      "sl": 162.7,
-      "thesis": "5G optical fiber cables & defense exports."
     },
     {
       "ticker": "TRIDENT",
